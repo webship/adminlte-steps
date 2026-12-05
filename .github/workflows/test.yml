@@ -90,6 +90,9 @@ jobs:
       - name: Run the assertions that must fail on the 4 pages
         run: npm run test:must-fail
 
+      - name: Check that the top bar and the cards' tools stay readable on the 4 pages, light and dark
+        run: npm run test:contrast
+
       - name: Run the test suite on the 3.2 pages
         env:
           LAUNCH_URL: http://adminlte-steps-demo.ddev.site/3.2
@@ -101,6 +104,11 @@ jobs:
           LAUNCH_URL: http://adminlte-steps-demo.ddev.site/3.2
           MUST_FAIL_TAGS: '@must-fail and not @lte4'
         run: npm run test:must-fail
+
+      - name: Check that the top bar and the cards' tools stay readable on the 3.2 pages
+        env:
+          LAUNCH_URL: http://adminlte-steps-demo.ddev.site/3.2
+        run: npm run test:contrast
 
       - name: Upload test report
         if: always()
