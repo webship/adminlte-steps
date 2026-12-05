@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team chat | Field Office</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="vendor/admin-lte-3.2.0/css/adminlte.min.css">
+</head>
+<body class="hold-transition sidebar-mini">
+  <div class="wrapper">
+    <nav class="main-header navbar navbar-expand navbar-white navbar-light" aria-label="Top bar">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" data-widget="pushmenu" href="#" role="button" aria-label="Toggle the sidebar">☰</a></li>
+        <li class="nav-item d-none d-sm-inline-block"><a href="index.html" class="nav-link">Home</a></li>
+      </ul>
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" data-widget="fullscreen" href="#" role="button" aria-label="Full screen">⤢</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" aria-expanded="false">Account</a>
+          <div class="dropdown-menu dropdown-menu-right"><a class="dropdown-item" href="settings.html">Profile</a><a class="dropdown-item" href="#">Sign out</a></div>
+        </li>
+      </ul>
+    </nav>
+    <aside class="main-sidebar sidebar-dark-primary elevation-4">
+      <a href="index.html" class="brand-link"><span class="brand-text font-weight-light">Field Office</span></a>
+      <div class="sidebar">
+        <nav class="mt-2" aria-label="Main navigation">
+          <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" data-accordion="false">
+          <li class="nav-item"><a href="index.html" class="nav-link"><i class="nav-icon" aria-hidden="true">•</i><p>Dashboard</p></a></li>
+          <li class="nav-item menu-open">
+            <a href="#" class="nav-link active"><i class="nav-icon" aria-hidden="true">•</i><p>Reports <i class="right" aria-hidden="true">‹</i></p></a>
+            <ul class="nav nav-treeview">
+              <li class="nav-item"><a href="cards.html" class="nav-link"><i class="nav-icon" aria-hidden="true">•</i><p>Cards</p></a></li>
+              <li class="nav-item"><a href="chat.html" class="nav-link active"><i class="nav-icon" aria-hidden="true">•</i><p>Team chat</p></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="components.html" class="nav-link"><i class="nav-icon" aria-hidden="true">•</i><p>Components</p></a></li>
+          <li class="nav-item">
+            <a href="#" class="nav-link"><i class="nav-icon" aria-hidden="true">•</i><p>Settings <i class="right" aria-hidden="true">‹</i></p></a>
+            <ul class="nav nav-treeview">
+              <li class="nav-item"><a href="settings.html" class="nav-link"><i class="nav-icon" aria-hidden="true">•</i><p>Profile</p></a></li>
+              <li class="nav-item"><a href="#" class="nav-link"><i class="nav-icon" aria-hidden="true">•</i><p>Security</p></a></li>
+            </ul>
+          </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+    <div class="content-wrapper">
+      <div class="content-header"><div class="container-fluid"><h1 class="m-0">Team chat</h1></div></div>
+      <section class="content"><div class="container-fluid">
+        <div class="row"><div class="col-md-6">
+          <div class="card direct-chat direct-chat-primary">
+            <div class="card-header">
+              <h3 class="card-title">Team chat</h3>
+              <div class="card-tools">
+                <button type="button" class="btn btn-tool" data-widget="chat-pane-toggle" title="Contacts" aria-label="Contacts">☰</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="direct-chat-messages">
+                <div class="direct-chat-msg"><div class="direct-chat-infos clearfix"><span class="direct-chat-name">Field Observer</span></div><div class="direct-chat-text">The tide gauge is back online.</div></div>
+                <div class="direct-chat-msg end"><div class="direct-chat-infos clearfix"><span class="direct-chat-name">Office</span></div><div class="direct-chat-text">Thank you, noted.</div></div>
+              </div>
+              <div class="direct-chat-contacts">
+                <ul class="contacts-list">
+                  <li><a href="#"><div class="contacts-list-info"><span class="contacts-list-name">Field Observer</span></div></a></li>
+                  <li><a href="#"><div class="contacts-list-info"><span class="contacts-list-name">Boat Keeper</span></div></a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div></div>
+      </div></section>
+    </div>
+    <footer class="main-footer"><strong>Field Office</strong>, a demo of the step pack.</footer>
+  </div>
+  <script src="vendor/jquery-3.6.4/jquery.min.js"></script>
+  <script src="vendor/bootstrap-4.6.2/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/admin-lte-3.2.0/js/adminlte.min.js"></script>
+</body>
+</html>
