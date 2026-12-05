@@ -118,7 +118,8 @@ Then(/^the page should( not)? be in full screen$/, async function (not) {
  * AdminLTE 4 only (3.2 has no color mode switcher, and the step fails there with a hint, never passes quietly).
  * Switch the color mode with the page's own switcher: the button whose label (or value) is the mode, "Light", "Dark"
  * or "Auto", opened from its drop-down menu first when it is hidden there; then wait until the mode is applied (its
- * button pressed, and for light or dark, the page drawn in it: data-bs-theme on the page).
+ * button pressed, and for light or dark, the page drawn in it: data-bs-theme on the page) and the page's colours
+ * have finished moving to it (they change with a transition).
  *
  * Example #1: When I switch the dashboard's color mode to "Dark"
  * Example #2: When I switch the dashboard's color mode to "Light"
@@ -147,7 +148,7 @@ When(/^(?:I |we )?switch the dashboard's color mode to "([^"]*)"$/, async functi
     const s = lib.colorState();
     const b = s.buttons.find((x) => x.value === a.value);
     const applied = a.value === 'auto' ? true : s.theme === a.value;
-    return { done: !!b && b.pressed && applied, state: s };
+    return { done: !!b && b.pressed && applied && s.settled, state: s };
   }, { value: hit.value }, h.budget(this));
   if (result.done) return;
   throw h.failure(this.page, `Expected the color mode "${mode}" to be applied after its button was clicked, but the page is drawn in "${result.state.theme || 'its default'}".`, {
@@ -168,7 +169,7 @@ When(/^(?:I |we )?switch the dashboard's color mode to "([^"]*)"$/, async functi
  */
 Then(/^the dashboard's color mode should be "([^"]*)"$/, async function (mode) {
   const want = h.norm(mode).toLowerCase();
-  const result = await h.poll(this, (lib, a) => { const s = lib.colorState(); return { done: s.theme === a.want, state: s, buttons: s.buttons.length }; }, { want }, h.budget(this));
+  const result = await h.poll(this, (lib, a) => { const s = lib.colorState(); return { done: s.theme === a.want && s.settled, state: s, buttons: s.buttons.length }; }, { want }, h.budget(this));
   if (result.done) return;
   const s = result.state || {};
   throw h.failure(this.page, `Expected the dashboard's color mode to be "${want}", but the page is drawn in "${s.theme || 'no mode (no data-bs-theme on the page)'}".`, {

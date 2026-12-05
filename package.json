@@ -25,7 +25,8 @@
     "demo:stop": "cd demo-site && ddev stop",
     "generate-reports": "generate-reports",
     "test:fast": "SLOW_MO=0 cucumber-js --config cucumber.js",
-    "test:v3": "LAUNCH_URL=${LAUNCH_URL:-http://127.0.0.1:8080}/3.2 CUCUMBER_TAGS='not @wip and not @must-fail and not @lte4' cucumber-js --config cucumber.js"
+    "test:v3": "LAUNCH_URL=${LAUNCH_URL:-http://127.0.0.1:8080}/3.2 CUCUMBER_TAGS='not @wip and not @must-fail and not @lte4' cucumber-js --config cucumber.js",
+    "test:contrast": "node tests/check-contrast.js"
   },
   "keywords": [
     "webship-js",

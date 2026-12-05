@@ -1,0 +1,5 @@
+/* The demo's one change to AdminLTE 4's look: its card tools (.btn-tool) are drawn in the theme's body colour at half
+   strength, about 3.1:1 against a card in light mode and 4.1:1 in dark mode, under the 4.5:1 that small text needs.
+   Here they take the theme's secondary colour, so they stay readable in light and dark mode alike (data-bs-theme). */
+.card-tools .btn-tool { color: var(--bs-secondary-color); }
+.card-tools .btn-tool:hover, .card-tools .btn-tool:focus { color: var(--bs-emphasis-color); }

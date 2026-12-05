@@ -1,0 +1,7 @@
+/* The demo's changes to AdminLTE 3.2's look. Its card tools (.btn-tool) are drawn in #adb5bd, about 2.1:1 against a
+   white card, under the 4.5:1 that small text needs. Here they take Bootstrap 4's secondary text colour, #6c757d. */
+.card-tools .btn-tool { color: #6c757d; }
+.card-tools .btn-tool:hover, .card-tools .btn-tool:focus { color: #343a40; }
+/* And its light top bar's links (.navbar-light, rgba(0, 0, 0, 0.5)) are about 4.0:1 against white: here, 0.7. */
+.main-header.navbar-light .navbar-nav .nav-link { color: rgba(0, 0, 0, 0.7); }
+.main-header.navbar-light .navbar-nav .nav-link:hover, .main-header.navbar-light .navbar-nav .nav-link:focus { color: rgba(0, 0, 0, 0.9); }

@@ -295,6 +295,7 @@ npx cucumber-js --dry-run  # no undefined and no ambiguous step
 LAUNCH_URL=http://127.0.0.1:8080 npm test              # the suite, against the 4 pages
 LAUNCH_URL=http://127.0.0.1:8080 npm run test:v3       # the suite, against the 3.2 pages
 LAUNCH_URL=http://127.0.0.1:8080 npm run test:must-fail   # assertions that must fail, each with its message
+LAUNCH_URL=http://127.0.0.1:8080 npm run test:contrast    # the top bar and the cards' tools readable, light and dark
 ```
 
 `tests/must-fail/` holds scenarios that assert something that is not true on the
@@ -316,6 +317,11 @@ demo's tree menu leaves out the `role` the documentation puts on its `<ul>`
 (`navigation` on 4, `menu` on 3.2), which makes its items fail the
 accessibility audit's list rule; the `<nav>` around it carries the name.
 
+- The demo's own style sheet, `css/demo.css` (one for each version), changes only colours AdminLTE draws below the
+  4.5:1 contrast small text needs: the card tools (about 3.1:1 in light mode and 4.1:1 in dark mode on 4; 2.1:1 on
+  3.2) and 3.2's light top bar links (about 4.0:1). `npm run test:contrast` (`tests/check-contrast.js`) checks that
+  the top bar's links and the cards' tools stay at 4.5:1 or more, in light and dark mode on 4, measuring the colour a
+  person sees: the axe audit leaves those glyphs out, since they are `aria-hidden` and named by their `aria-label`.
 - AdminLTE is released under the
   [MIT licence](https://github.com/ColorlibHQ/AdminLTE/blob/master/LICENSE),
   copyright Colorlib; its compiled files (4.10.4 in `demo-site/vendor/`, 3.2.0

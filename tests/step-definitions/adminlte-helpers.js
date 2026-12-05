@@ -234,7 +234,9 @@ function pageLibrary() {
     return all('[data-bs-theme-value]').map((b) => ({ ref: ref(b), value: b.getAttribute('data-bs-theme-value'), names: [norm(b.textContent), b.getAttribute('data-bs-theme-value'), b.getAttribute('aria-label') || ''].filter(Boolean), pressed: b.getAttribute('aria-pressed') === 'true' || b.classList.contains('active') }));
   }
   function colorState() {
-    return { theme: document.documentElement.getAttribute('data-bs-theme') || '', buttons: colorButtons().map((b) => ({ value: b.value, name: b.names[0], pressed: b.pressed })) };
+    let settled = true;
+    try { settled = document.getAnimations().every((x) => x.playState !== 'running'); } catch (e) { /* an old browser */ }
+    return { theme: document.documentElement.getAttribute('data-bs-theme') || '', settled, buttons: colorButtons().map((b) => ({ value: b.value, name: b.names[0], pressed: b.pressed })) };
   }
   /** The control that shows a hidden color button: the toggle of the drop-down menu it sits in. */
   function dropdownToggleOf(r) {
