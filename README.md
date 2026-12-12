@@ -340,6 +340,10 @@ moves, what 4 and 3.2 do differently. The steps were written from that, and
 are proven on AdminLTE 4.10.4 (Bootstrap 5.3.9) and 3.2.0 (Bootstrap 4.6.2,
 jQuery 3.6.4), in English, with Chromium.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT
