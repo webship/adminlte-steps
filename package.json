@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/adminlte-steps",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Cucumber step definitions for the components AdminLTE adds to Bootstrap, for any dashboard built on AdminLTE 4 (and 3.2 where the same step holds), a plugin for webship-js (Playwright and Cucumber): the sidebar and its toggle, the tree menu of the sidebar, a card's tools (collapse, maximize, remove), a chat's contacts pane, full screen and the color mode, each step waiting on the component's own classes, events and the end of its movement. Load it beside @webship-js/bootstrap-steps for the Bootstrap components inside the dashboard.",
   "main": "tests/step-definitions/adminlte-helpers.js",
   "files": [

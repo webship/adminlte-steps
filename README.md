@@ -2,6 +2,10 @@
 
 # adminlte-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/adminlte-steps) · [GitHub](https://github.com/webship/adminlte-steps) · [Issues](https://github.com/webship/adminlte-steps/issues) · [Releases](https://github.com/webship/adminlte-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/adminlte-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for the components AdminLTE adds to Bootstrap, for
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser
 automation harness built on Playwright and Cucumber-js.
@@ -200,6 +204,14 @@ todo list of 3.2, and the charts and plugins a dashboard adds.
 ```bash
 npm install --save-dev @webship-js/bootstrap-steps @webship-js/adminlte-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-adminlte`](https://webship.co/docs/webship-workspace/1.0.x/plugins/adminlte) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-adminlte#install).
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
